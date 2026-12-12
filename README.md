@@ -10,10 +10,11 @@ from cells, organs, skeletons, muscles, fluids, and articulated appendages.
 They move through a top-down world while remaining vertically oriented. They
 can feed, fight, heal, reproduce, mutate, grasp materials, lose limbs, and die.
 
-The long-term target is one recurrent action-conditioned DiT with a continuous
-VAE decoder: controls and world state in, playable frames and causal state out.
-We are getting there in stages instead of pretending one model already does
-everything.
+Today the playable build combines deterministic simulation with learned
+controllers and a neural renderer. The long-term research target is one
+recurrent action-conditioned DiT with a continuous VAE decoder: controls and
+world state in, playable frames and causal state out. The current ensemble is
+not that monolithic model; see [What is neural](#what-is-neural).
 
 ## Current build
 
