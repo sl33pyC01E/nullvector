@@ -1,20 +1,12 @@
 # NULLVECTOR
 
-NULLVECTOR is a 2.5D cellular world simulation built around physical creatures,
-ecology, evolution, and neural rendering. The short version is:
+I built a playable 2.5D simulation where creatures are made of cells, limbs, and organs. They can feed, move, take damage, and interact with the world as bodies rather than sprites with fixed animations. Think Powder Game + Spore + Rain World + Caves of Qud.
 
-**Powder Game + Spore + Rain World + Caves of Qud.**
+**Example result:** In this feeding demo, you can watch the creature plant its feet and bring its feeder into contact with food. There are more clips in [Selected results](#selected-results), including grasping, throwing, and limb damage.
 
-The current build is a playable research prototype. Creatures are assembled
-from cells, organs, skeletons, muscles, fluids, and articulated appendages.
-They move through a top-down world while remaining vertically oriented. They
-can feed, fight, heal, reproduce, mutate, grasp materials, lose limbs, and die.
+![Grounded motion and feeding in NULLVECTOR](examples/showcase/articulated_grounded_feeding_v12.gif)
 
-Today the playable build combines deterministic simulation with learned
-controllers and a neural renderer. The long-term research target is one
-recurrent action-conditioned DiT with a continuous VAE decoder: controls and
-world state in, playable frames and causal state out. The current ensemble is
-not that monolithic model; see [What is neural](#what-is-neural).
+**Why it matters:** I wanted to see what learned controllers and a neural renderer could add to a simulation without taking away the physical state that makes interactions inspectable. The playable build is a hybrid of deterministic simulation and learned components. The [single-model version](#what-is-neural) is a research goal, not what this demo runs.
 
 ## Current build
 
